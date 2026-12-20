@@ -1,40 +1,40 @@
 # 🐧 LINUX | DAY 02
 
-\<div align="center">
+<div align="center">
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=venom&height=190&color=0:090E1A,45:142B4D,100:5427A8&text=DAY%2002&fontColor=FFFFFF&fontSize=55&fontAlignY=40&desc=FILE%20OPERATIONS%20%7C%20REDIRECTION&descSize=14&descAlignY=63&animation=fadeIn](https://capsule-render.vercel.app/api?type=venom\&height=190\&color=0:090E1A,45:142B4D,100:5427A8\&text=DAY%2002\&fontColor=FFFFFF\&fontSize=55\&fontAlignY=40\&desc=FILE%20OPERATIONS%20%7C%20REDIRECTION\&descSize=14\&descAlignY=63\&animation=fadeIn)" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=190&color=0:090E1A,45:142B4D,100:5427A8&text=DAY%2002&fontColor=FFFFFF&fontSize=55&fontAlignY=40&desc=FILE%20OPERATIONS%20%7C%20REDIRECTION&descSize=14&descAlignY=63&animation=fadeIn" />
 
 ### FILE OPERATIONS & REDIRECTION IN LINUX
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Writing+And+Reading+Files;Understanding+Output+Redirection;Copying+And+Moving+Files;Managing+Files+And+Directories](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=14\&duration=2800\&pause=900\&color=38BDF8\&center=true\&vCenter=true\&width=650\&lines=Writing+And+Reading+Files;Understanding+Output+Redirection;Copying+And+Moving+Files;Managing+Files+And+Directories)" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Writing+And+Reading+Files;Understanding+Output+Redirection;Copying+And+Moving+Files;Managing+Files+And+Directories" />
 
-\<br/>
+<br/>
 
-\<img src="[https://img.shields.io/badge/DATE-DECEMBER%2019%2C%202026-0EA5E9?style=for-the-badge&labelColor=0D1117](https://img.shields.io/badge/DATE-DECEMBER%2019%2C%202026-0EA5E9?style=for-the-badge\&labelColor=0D1117)" /> \<img src="[https://img.shields.io/badge/ENVIRONMENT-UBUNTU%20%7C%20WSL2-6366F1?style=for-the-badge&labelColor=0D1117](https://img.shields.io/badge/ENVIRONMENT-UBUNTU%20%7C%20WSL2-6366F1?style=for-the-badge\&labelColor=0D1117)" /> \<img src="[https://img.shields.io/badge/PROGRESS-5%25%20%E2%86%92%2010%25-8B5CF6?style=for-the-badge&labelColor=0D1117](https://img.shields.io/badge/PROGRESS-5%25%20%E2%86%92%2010%25-8B5CF6?style=for-the-badge\&labelColor=0D1117)" />
+<img src="https://img.shields.io/badge/DATE-DECEMBER%2019%2C%202026-0EA5E9?style=for-the-badge&labelColor=0D1117" /> <img src="https://img.shields.io/badge/ENVIRONMENT-UBUNTU%20%7C%20WSL2-6366F1?style=for-the-badge&labelColor=0D1117" /> <img src="https://img.shields.io/badge/PROGRESS-5%25%20%E2%86%92%2010%25-8B5CF6?style=for-the-badge&labelColor=0D1117" />
 
-\</div>
+</div>
 
 ---
 
-## \<img src="[https://img.shields.io/badge/01-COMMANDS%20LEARNED-0EA5E9?style=for-the-badge&labelColor=0D1117](https://img.shields.io/badge/01-COMMANDS%20LEARNED-0EA5E9?style=for-the-badge\&labelColor=0D1117)" />
+## <img src="https://img.shields.io/badge/01-COMMANDS%20LEARNED-0EA5E9?style=for-the-badge&labelColor=0D1117" />
 
 This session focuses on Linux file operations, output redirection, and basic file management.
 
-| COMMAND    | PURPOSE                                                                | EXAMPLE                                  |
-| :--------- | :--------------------------------------------------------------------- | :--------------------------------------- |
-| `echo`     | Prints text to the terminal.                                           | `echo "day 2 start ho gya"`              |
-| `>`        | Redirects output into a file, overwriting existing content.            | `echo "I am siddharth." > intro.txt`     |
-| `>>`       | Appends output to the end of a file without removing existing content. | `echo "I am a programmer." >> intro.txt` |
-| `cat`      | Displays the contents of a file in the terminal.                       | `cat intro.txt`                          |
-| `cp`       | Copies a file to a new file or destination path.                       | `cp intro.txt backup.txt`                |
-| `mv`       | Renames a file or moves it into another directory.                     | `mv learning-log practice.txt`           |
-| `rm`       | Permanently deletes a file (there is no Recycle Bin in Linux).         | `rm practice.txt`                        |
-| `rm -r`    | Permanently deletes a directory and its contents recursively.          | `rm -r archive/`                         |
-| `mkdir -p` | Creates nested directories without errors if they already exist.       | `mkdir -p project/day2`                  |
+| COMMAND | PURPOSE | EXAMPLE |
+|:---|:---|:---|
+| `echo` | Prints text to the terminal. | `echo "day 2 start ho gya"` |
+| `>` | Redirects output into a file, overwriting existing content. | `echo "I am siddharth." > intro.txt` |
+| `>>` | Appends output to the end of a file without removing existing content. | `echo "I am a programmer." >> intro.txt` |
+| `cat` | Displays the contents of a file in the terminal. | `cat intro.txt` |
+| `cp` | Copies a file to a new file or destination path. | `cp intro.txt backup.txt` |
+| `mv` | Renames a file or moves it into another directory. | `mv learning-log practice.txt` |
+| `rm` | Permanently deletes a file (there is no Recycle Bin in Linux). | `rm practice.txt` |
+| `rm -r` | Permanently deletes a directory and its contents recursively. | `rm -r archive/` |
+| `mkdir -p` | Creates nested directories without errors if they already exist. | `mkdir -p project/day2` |
 
 ---
 
-## \<img src="[https://img.shields.io/badge/02-KEY%20LESSONS%20%26%20GOTCHAS-6366F1?style=for-the-badge&labelColor=0D1117](https://img.shields.io/badge/02-KEY%20LESSONS%20%26%20GOTCHAS-6366F1?style=for-the-badge\&labelColor=0D1117)" />
+## <img src="https://img.shields.io/badge/02-KEY%20LESSONS%20%26%20GOTCHAS-6366F1?style=for-the-badge&labelColor=0D1117" />
 
 Important observations and practical lessons from this session.
 
@@ -58,7 +58,7 @@ To delete a directory cleanly, navigate outside it first using `cd ..`, then exe
 
 ---
 
-## \<img src="[https://img.shields.io/badge/03-HANDS%20ON%20PRACTICE%20SUMMARY-8B5CF6?style=for-the-badge&labelColor=0D1117](https://img.shields.io/badge/03-HANDS%20ON%20PRACTICE%20SUMMARY-8B5CF6?style=for-the-badge\&labelColor=0D1117)" />
+## <img src="https://img.shields.io/badge/03-HANDS%20ON%20PRACTICE%20SUMMARY-8B5CF6?style=for-the-badge&labelColor=0D1117" />
 
 The following commands represent the practical workflow performed during this session.
 
@@ -94,9 +94,9 @@ cd .. && rm -r archive/
 
 ---
 
-## \<img src="[https://img.shields.io/badge/04-LEARNING%20CHECKLIST-A78BFA?style=for-the-badge&labelColor=0D1117](https://img.shields.io/badge/04-LEARNING%20CHECKLIST-A78BFA?style=for-the-badge\&labelColor=0D1117)" />
+## <img src="https://img.shields.io/badge/04-LEARNING%20CHECKLIST-A78BFA?style=for-the-badge&labelColor=0D1117" />
 
-\<sub>Day 02 — Practical Learning Progress\</sub>
+<sub>Day 02 — Practical Learning Progress</sub>
 
 - [x] Practiced `echo`, `>` (overwrite), and `>>` (append).
 - [x] Read file contents using `cat`.
@@ -106,16 +106,16 @@ cd .. && rm -r archive/
 
 ---
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2500&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=UNDERSTAND+FILE+OPERATIONS;PRACTICE+COMMAND+LINE+SKILLS;BUILD+STRONG+LINUX+FOUNDATIONS](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=17\&duration=2500\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=600\&lines=UNDERSTAND+FILE+OPERATIONS;PRACTICE+COMMAND+LINE+SKILLS;BUILD+STRONG+LINUX+FOUNDATIONS)" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2500&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=UNDERSTAND+FILE+OPERATIONS;PRACTICE+COMMAND+LINE+SKILLS;BUILD+STRONG+LINUX+FOUNDATIONS" />
 
-\<br/>
+<br/>
 
 **DAY 02 — LINUX LEARNING JOURNEY**
 
 *Learn with Purpose · Practice with Consistency · Build with Intent*
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:5427A8,50:142B4D,100:090E1A&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:5427A8,50:142B4D,100:090E1A\&height=100\&section=footer)" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:5427A8,50:142B4D,100:090E1A&height=100&section=footer" />
 
-\</div>
+</div>
