@@ -36,24 +36,23 @@ A quick overview of the certifications earned during my academic journey.
 
 ### 🔹 01. Certificate Course in Basic of AI
 
-<details>
-<summary><b>Certification Details</b></summary>
+<div align="center">
+
+<img src="./certifications/AMITY/Download_Certificate.png" alt="Certificate Course in Basic of AI - Siddharth Kumar" width="85%" />
+
+**Certificate Course in Basic of AI**
+
+<sub>Issued by Amity University Online · 28 September 2026</sub>
+
+</div>
+
+**Certification Details**
 
 - **Issued by:** Amity University Online
 - **Awarded to:** Siddharth Kumar
 - **Date:** 28 September 2026
 - **Certification ID:** `umBAzuFjBu`
 - **Category:** AI / Technology
-
-</details>
-
-<div align="center">
-
-<img src="./Download_Certificate.jpg" alt="Certificate Course in Basic of AI - Siddharth Kumar" width="85%" />
-
-<sub>Certificate issued by Amity University Online</sub>
-
-</div>
 
 ---
 
@@ -76,6 +75,7 @@ A quick overview of the certifications earned during my academic journey.
 This repository is maintained as a record of my academic certifications and learning milestones.
 
 **Future Certificate Updates:**
+
 - Add the new certificate to the Certification Index.
 - Create a new certificate showcase entry.
 - Include its original image file in the repository.
