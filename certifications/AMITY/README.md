@@ -115,11 +115,7 @@ A quick-scan summary of all verified certifications in this archive.
 
 This directory is actively maintained as a verifiable proof-of-work archive for academic and technical credentials.
 
-**Standard Operating Procedure (Adding New Certificates):**
-1. **Upload Asset:** Save the high-resolution certificate image (`.png`) inside `certifications/AMITY/` using a clean naming format (e.g., `02_cloud_fundamentals.png`).
-2. **Update Counter:** Increment the `TOTAL CERTIFICATES` badge count in the header.
-3. **Update Index:** Append a new row to the **Certification Index** table with the exact Credential ID and jump link.
-4. **Add Showcase:** Copy the hidden template block, update the structured details table and `Key Competencies`, and link the image path.
+
 
 ---
 
