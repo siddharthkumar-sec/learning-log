@@ -1,138 +1,135 @@
-# 🎓 AMITY UNIVERSITY ONLINE | CERTIFICATIONS
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=190&color=0:090E1A,45:142B4D,100:5427A8&text=CERTIFICATIONS&fontColor=FFFFFF&fontSize=43&fontAlignY=40&desc=ACADEMIC%20GROWTH%20%7C%20TECHNICAL%20LEARNING%20%7C%20ACHIEVEMENTS&descSize=12&descAlignY=63&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=190&color=0:090E1A,45:142B4D,100:5427A8&text=CERTIFICATIONS&fontColor=FFFFFF&fontSize=43&fontAlignY=40&desc=LEARNING%20%7C%20GROWTH%20%7C%20ACHIEVEMENT&descSize=13&descAlignY=63&animation=fadeIn" />
+
+### 🎓 AMITY UNIVERSITY ONLINE | ACADEMIC CREDENTIALS & CERTIFICATION PORTFOLIO
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Continuous+Learning;Building+Technical+Knowledge;Documenting+Academic+Achievements;Growing+Through+Certifications" />
 
 <br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Learning+Beyond+The+Classroom;Building+Technical+Knowledge;Documenting+Every+Achievement;Progress+Through+Continuous+Learning" />
-
-<br/><br/>
 
 <img src="https://img.shields.io/badge/INSTITUTION-AMITY%20UNIVERSITY%20ONLINE-0EA5E9?style=for-the-badge&labelColor=0D1117" />
 <img src="https://img.shields.io/badge/PROGRAM-BCA%20%7C%20CLOUD%20%26%20SECURITY-6366F1?style=for-the-badge&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/STATUS-ACTIVE%20LEARNING-8B5CF6?style=for-the-badge&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/TOTAL%20CERTIFICATES-01-8B5CF6?style=for-the-badge&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/STATUS-ACTIVE%20LEARNING-A78BFA?style=for-the-badge&labelColor=0D1117" />
 
 <br/><br/>
 
-*An organized record of certifications and academic accomplishments throughout my BCA in Cloud Computing & Security (2026–2029).*
+*A verified, structured archive of academic certifications, workshops, and technical credentials earned during my BCA in Cloud Computing & Security (2026–2029).*
 
 </div>
 
 ---
 
-## <img src="https://img.shields.io/badge/01-CERTIFICATION%20INDEX-0EA5E9?style=for-the-badge&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/01-CERTIFICATION%20INDEX-0EA5E9?style=for-the-badge&labelColor=0D1117" />
 
-A structured overview of the certifications earned during my academic and technical learning journey.
+A quick-scan summary of all verified certifications in this archive.
 
-| # | CERTIFICATION | CATEGORY | DATE | CREDENTIAL ID |
-| :---: | :--- | :--- | :---: | :---: |
-| **01** | **Certificate Course in Basic of AI** | AI / Technology | 28 Sep 2026 | `umBAzuFjBu` |
-
-<sub>Certification records will be updated as new credentials are earned.</sub>
+| # | Certification Title | Domain / Category | Issue Date | Credential ID | Status | Preview |
+| :-: | :--- | :--- | :---: | :---: | :---: | :---: |
+| **01** | **Certificate Course in Basic of AI** | AI / Technology | 28 Sep 2026 | `umBAzuFjBu` | ✅ Verified | [View](#-01-certificate-course-in-basic-of-ai) |
 
 ---
 
-## <img src="https://img.shields.io/badge/02-CERTIFICATE%20SHOWCASE-6366F1?style=for-the-badge&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/02-CERTIFICATE%20SHOWCASE-6366F1?style=for-the-badge&labelColor=0D1117" />
 
 ### 🔹 01. Certificate Course in Basic of AI
 
-<div align="center">
-
-<img src="./certifications/AMITY/Download_Certificate.png" alt="Certificate Course in Basic of AI - Siddharth Kumar" width="85%" />
+<details>
+<summary><b>📄 View Credential Details & Key Takeaways</b></summary>
 
 <br/>
 
-<sub><i>Certificate issued by Amity University Online</i></sub>
-
-</div>
-
-### Certification Information
-
-| FIELD | DETAILS |
+| Field | Details |
 | :--- | :--- |
-| **Issued By** | Amity University Online |
-| **Awarded To** | Siddharth Kumar |
-| **Date of Issue** | 28 September 2026 |
+| **Issuing Organization** | Amity University Online |
+| **Recipient** | Siddharth Kumar |
+| **Issue Date** | 28 September 2026 |
 | **Credential ID** | `umBAzuFjBu` |
-| **Category** | AI / Technology |
+| **Domain** | Artificial Intelligence / Emerging Tech |
+| **Verification** | Official QR Code & Credential ID included on certificate |
+| **Key Competencies** | Foundational AI concepts, core machine learning principles, and practical real-world AI applications. |
 
----
-
-## <img src="https://img.shields.io/badge/03-LEARNING%20DIRECTION-8B5CF6?style=for-the-badge&labelColor=0D1117" />
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2500&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=LEARN+WITH+PURPOSE;BUILD+WITH+KNOWLEDGE;IMPROVE+WITH+EVERY+STEP" />
+</details>
 
 <br/>
 
-*Learn with Purpose · Practice with Consistency · Build with Intent*
-
+<div align="center">
+  <img src="./Download_Certificate.png" alt="Certificate Course in Basic of AI - Siddharth Kumar" width="85%" />
+  <br/>
+  <sub><i>Official Certificate of Accomplishment issued by Amity University Online (ID: umBAzuFjBu)</i></sub>
 </div>
-
----
-
-## <img src="https://img.shields.io/badge/04-REPOSITORY%20STRUCTURE-A78BFA?style=for-the-badge&labelColor=0D1117" />
-
-```text
-certifications/
-└── AMITY/
-    ├── Download_Certificate.png
-    └── README.md
-```
-
-**Adding future certifications:**
-
-1. Add the new certificate details to the Certification Index.
-2. Create a new numbered entry in the Certificate Showcase.
-3. Place the certificate image inside the appropriate folder.
-4. Use the correct relative image path.
-5. Add the credential ID and issue date wherever available.
-
----
 
 <!--
 =================================================================
+📝 FUTURE CERTIFICATE TEMPLATE (Copy & paste below when adding new certs):
 
-FUTURE CERTIFICATE TEMPLATE
-Copy this block when adding another certificate.
+---
 
-### 🔹 02. [Certificate Name]
+### 🔹 02. [Certificate Title]
+
+<details>
+<summary><b>📄 View Credential Details & Key Takeaways</b></summary>
+
+<br/>
+
+| Field | Details |
+| :--- | :--- |
+| **Issuing Organization** | Amity University Online |
+| **Recipient** | Siddharth Kumar |
+| **Issue Date** | [DD Month YYYY] |
+| **Credential ID** | `[Credential ID]` |
+| **Domain** | [e.g., Cloud Computing / Cybersecurity / Linux] |
+| **Verification** | Official QR Code & Credential ID included on certificate |
+| **Key Competencies** | [1-line summary of skills & concepts mastered] |
+
+</details>
+
+<br/>
+
+<div align="center">
+  <img src="./[file-name].png" alt="[Certificate Title] - Siddharth Kumar" width="85%" />
+  <br/>
+  <sub><i>Official Certificate of Accomplishment issued by Amity University Online (ID: [Credential ID])</i></sub>
+</div>
+=================================================================
+-->
+
+---
+
+<img src="https://img.shields.io/badge/03-LEARNING%20PHILOSOPHY-8B5CF6?style=for-the-badge&labelColor=0D1117" />
 
 <div align="center">
 
-<img src="./certifications/AMITY/[Certificate-Image.png]" alt="[Certificate Name]" width="85%" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2500&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=LEARN+CONTINUOUSLY;APPLY+KNOWLEDGE+PRACTICALLY;KEEP+BUILDING+AND+IMPROVING" />
+
+<br/>
+
+**Learn with Purpose · Practice with Consistency · Grow with Intent**
 
 </div>
 
-### Certification Information
+---
 
-| FIELD | DETAILS |
-| :--- | :--- |
-| **Issued By** | Amity University Online |
-| **Awarded To** | Siddharth Kumar |
-| **Date of Issue** | [DD Month YYYY] |
-| **Credential ID** | `[Credential ID]` |
-| **Category** | [Category] |
+<img src="https://img.shields.io/badge/04-REPOSITORY%20MAINTENANCE-A78BFA?style=for-the-badge&labelColor=0D1117" />
 
-=================================================================
--->
+This directory is actively maintained as a verifiable proof-of-work archive for academic and technical credentials.
+
+**Standard Operating Procedure (Adding New Certificates):**
+1. **Upload Asset:** Save the high-resolution certificate image (`.png`) inside `certifications/AMITY/` using a clean naming format (e.g., `02_cloud_fundamentals.png`).
+2. **Update Counter:** Increment the `TOTAL CERTIFICATES` badge count in the header.
+3. **Update Index:** Append a new row to the **Certification Index** table with the exact Credential ID and jump link.
+4. **Add Showcase:** Copy the hidden template block, update the structured details table and `Key Competencies`, and link the image path.
+
+---
 
 <div align="center">
 
 **MAINTAINED BY SIDDHARTH KUMAR**
 
-<a href="https://github.com/siddharthkumar-sec">GITHUB</a> • <a href="https://linkedin.com/in/siddharth-kumar-cloudsec">LINKEDIN</a>
+<a href="https://github.com/siddharthkumar-sec">GitHub</a> &nbsp;•&nbsp; <a href="https://linkedin.com/in/siddharth-kumar-cloudsec">LinkedIn</a>
 
 <br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2500&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=BUILDING+KNOWLEDGE;DOCUMENTING+PROGRESS;MOVING+FORWARD" />
-
-<br/>
-
-*Building. Automating. Securing.*
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:5427A8,50:142B4D,100:090E1A&height=100&section=footer" />
 
